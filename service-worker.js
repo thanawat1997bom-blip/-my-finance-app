@@ -2,13 +2,13 @@
 // App-shell caching only. All real data lives in Google Sheets via the
 // Apps Script Web App, fetched fresh each time the app is online.
 
-const CACHE_NAME = "raiap-raijai-v1";
+const CACHE_NAME = "raiap-raijai-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {
